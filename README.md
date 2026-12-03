@@ -4,16 +4,17 @@
 
 <p align="center"><img src="assets/logo-128.png" width="96" alt="IsenControl"></p>
 
+## ATENÇÃO
+
+A instalação e uso são por conta e risco do usuário, especialmente com relação a danos ou prejuízos decorrentes de seu uso.
+
+## ISENCONTROL
+
 Aplicativo Linux para atualizar CPU, FAN Speed e PUMP Speed no **SuperFrame
 Isengard Smart** e controlar a iluminação por USB/HID direto em uma controladora
 compatível. Projeto independente, sem vínculo com a fabricante.
 
 ![Tela do IsenControl — aba Visor](assets/screenshot.png)
-
-As capturas mostram as telas do aplicativo em funcionamento. As leituras de
-CPU, FAN e PUMP variam conforme o computador e o momento da captura. A imagem
-do pump acompanha os dados e efeitos configurados; ela não representa uma
-leitura de retorno dos LEDs físicos.
 
 ## Recursos
 
@@ -226,7 +227,7 @@ válido ou ser alterado pelo usuário. Os números das interfaces não são pres
 ### CPU, FAN e PUMP
 
 - CPU inicia em **Automático** e procura `Tctl` em `k10temp` ou `Package id` em
-  `coretemp`. O campo não oferece “Não configurado”; uma escolha vazia é
+  `coretemp`. O campo não oferece "Não configurado"; uma escolha vazia é
   recuperada como Automático. A seleção manual de um sensor válido continua disponível.
 - FAN automático tenta um rótulo explícito de ventoinha da CPU, como `CPU FAN`.
 - PUMP automático tenta um rótulo explícito contendo `PUMP`, como `AIO_PUMP`.
