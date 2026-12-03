@@ -1,0 +1,17 @@
+# Configuração opcional da interface de linha de comando, independente da GUI.
+# A interface gráfica salva suas opções na configuração local XDG do usuário.
+# Este arquivo não autoriza transmissão; é necessário --send na linha de comando.
+port = "auto"
+interval = 2.0
+cpu_sensor = "auto"
+
+# Ambos vazios: envia somente temperatura e preserva os campos RPM existentes.
+# Para atualizar os três campos, identifique os canais e preencha AMBOS.
+pump_sensor = ""
+fan_sensor = ""
+
+# Exemplos de sintaxe; substitua DRIVER e N pelos canais identificados:
+# port = "/dev/serial/by-path/SEU-CAMINHO-USB"
+# cpu_sensor = "hwmon:DRIVER:tempN_input"
+# pump_sensor = "hwmon:DRIVER:fanN_input"
+# fan_sensor = "hwmon:DRIVER:fanN_input"
