@@ -8,6 +8,10 @@
 
 A instalação e uso são por conta e risco do usuário, especialmente com relação a danos ou prejuízos decorrentes de seu uso.
 
+## HISTÓRIA
+
+Adquiri o Water Cooler SuperFrame Isengard Smart, mas foi frustrante descobrir que o fabricante não oferecia suporte ao Linux e os projetos paralelos que encontrei na internet também não resolveram o problema. Logo, o visor LCD se tornou inútil. Por isso, criei o IsenControl: um aplicativo gratuito e de código aberto que atualiza o visor com a temperatura da CPU e as rotações das ventoinhas e da bomba, além de controlar as cores e os efeitos da iluminação RGB em configurações compatíveis.
+
 ## ISENCONTROL
 
 Aplicativo Linux para atualizar CPU, FAN Speed e PUMP Speed no **SuperFrame
